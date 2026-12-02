@@ -213,4 +213,4 @@ jobs:
           dotnet-version: 10.0.402
       - run: dotnet restore MooreHotels.sln --locked-mode
       - run: dotnet build MooreHotels.sln --configuration Release --no-restore
-      - uses: github/codeql-action/analyze@fddeee1a7ece751b577e409a89057319e3172939 # v4
+      - uses: github/codeql-action/analyze@b325c8f679053f2c2c4a866643c6552da6c617c4 # v4
